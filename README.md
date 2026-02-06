@@ -1,1 +1,1 @@
-https://panizaajnovee-personal.github.io/my-first1/
+dinofirst 
